@@ -1,0 +1,120 @@
+div.des p{
+    color: orange;
+}
+
+div.child>p{
+    color: green;
+}
+
+h2+p{
+    color:firebrick;
+}
+h3~p{
+    color: blueviolet;
+}
+input[type]{
+    background-color:yellow;
+    border: 3px solid red;
+    
+}
+input[type]{
+            background-color: aqua;
+        }
+        input[type=text]{
+            background-color: blue;
+        }
+         input[required]{
+            border: 2px solid red;
+         }
+         a[href ^="https"]{
+            background-color:red;
+            
+         }
+
+         a[href$='.in/']{
+            background-color: green;
+
+         }  
+
+         a[href *='www.']{
+            background-color: violet;
+         }
+
+ button{
+            background-color: red;
+
+        }
+        button:hover{
+            background-color: green;
+        }
+        button:active{
+            background-color: blue;
+        }
+        input:focus{
+            border: 4px solid orange;
+            outline: none;
+        }
+        li:first-child{
+        background-color:red
+    }
+    li:last-child{
+        background-color: blue;
+    }
+    li:nth-child(6){
+        background-color: green;
+    }
+
+    li:nth-child(even){
+        background-color: blue;
+
+    }
+    li:nth-child(odd){
+        background-color: olive;
+    }
+
+
+    li:nth-child(3n){
+        background-color: yellow;
+    }
+
+p:nth-child(2){
+            background-color: red;
+        }
+        p:nth-of-type(2){
+            background-color: green;
+        }
+        input[type]:checked{
+            accent-color: orange;
+        }
+        input:disabled{
+            background-color:lightgray;
+        }
+        input:enabled{
+            background-color: green;
+        }
+        input:required{
+            border:3px solid red
+        }
+        input:optional{
+            border:3px solid yellow
+        }
+ div:empty{
+            background-color: olive;
+            height: 50px;
+        }
+        
+        p:not(.special){
+            color: red;
+        }
+        div :is(h1,h2,p){
+            color: red;
+        }
+        div :where(h1,h2,p){
+            color: pink;
+        }
+        h1{
+            color: green;
+        }
+         .box:has(h1){
+            border:3px gray solid
+         }
